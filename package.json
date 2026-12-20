@@ -1,0 +1,42 @@
+{
+  "name": "mrm-inspect",
+  "version": "1.0.0",
+  "description": "Official CLI & scoring engine for the Machine-Readable Marketing (MRM v2.0) Web Packaging Standard (MWPS 0-100): audits robots.txt AI-crawler governance, <32 KiB llms.txt manifests, connected @graph JSON-LD entity graphs, 1:1 Markdown mirrors, and SSR token efficiency.",
+  "type": "module",
+  "main": "./lib/inspector-core.mjs",
+  "bin": {
+    "mrm-inspect": "./bin/mrm-inspect.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "inspect": "node ./bin/mrm-inspect.mjs",
+    "test": "python3 -m pytest tests/test_all.py -q"
+  },
+  "keywords": [
+    "machine-readable-marketing",
+    "mrm",
+    "geo",
+    "generative-engine-optimization",
+    "llms-txt",
+    "json-ld",
+    "ai-crawlers",
+    "markdown-mirrors",
+    "seo",
+    "ai-agents"
+  ],
+  "author": "Valeriy Kurzemnek <https://kurzemnek.ru/method>",
+  "license": "MIT",
+  "homepage": "https://kurzemnek.ru/method",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kurzemnek/mrm-webbench.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
