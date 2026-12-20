@@ -1,5 +1,7 @@
 # MRM-WebBench v1.0 & `mrm-inspect` (CLI + Chrome Web Store Inspector)
 
+> **Author & Academic Index (`Valeriy Kurzemnek`):** [ORCID `0009-0004-4620-8541`](https://orcid.org/0009-0004-4620-8541) · [Google Scholar](https://scholar.google.com/citations?user=Uky5-0kAAAAJ) · [SSRN Author `14392028`](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14392028) · [SSRN Abstract `7848199`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7848199)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25442911.svg)](https://doi.org/10.5281/zenodo.25442911) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25447820.svg)](https://doi.org/10.5281/zenodo.25447820) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
 
 > **Paper II in the Machine-Readable Marketing (MRM v2.0) Working Paper Series** — CERN Zenodo Preprint DOI: [`10.5281/zenodo.25447820`](https://doi.org/10.5281/zenodo.25447820) (Permanent Concept DOI: [`10.5281/zenodo.25442911`](https://doi.org/10.5281/zenodo.25442911); Companion to Paper I `MRM-GuardBench v1.2`, DOI: [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504))  
