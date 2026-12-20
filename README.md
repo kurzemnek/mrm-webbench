@@ -63,3 +63,9 @@ python3 -m unittest discover -s tests -v
   url         = {https://doi.org/10.5281/zenodo.25442911}
 }
 ```
+
+
+---
+
+### Companion Paper III in the MRM v2.0 Trilogy
+- **Paper III (`Architecture Over Model Scale & MRM-ModelBench v1.0`, CERN Zenodo Preprint DOI: [`10.5281/zenodo.25452123`](https://doi.org/10.5281/zenodo.25452123), Concept DOI: [`10.5281/zenodo.25442901`](https://doi.org/10.5281/zenodo.25442901)):** [GitHub Repo (`kurzemnek/mrm-modelbench`)](https://github.com/kurzemnek/mrm-modelbench) · [Scholar Page](https://kurzemnek.github.io/mrm-modelbench/) · [EN Preprint PDF](https://kurzemnek.github.io/papers/MRM_ModelBench_Preprint_EN_v1.pdf) · [RU Preprint PDF](https://kurzemnek.github.io/papers/MRM_ModelBench_Paper_RU_v1.pdf)
